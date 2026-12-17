@@ -1,7 +1,7 @@
 # Tenancy for Laravel Go
 
 <!-- crenspire:header -->
-[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-tenancy.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-tenancy) ![Laravel Go 0.3](https://img.shields.io/badge/Laravel%20Go-0.3-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-tenancy.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-tenancy) ![Laravel Go 0.4](https://img.shields.io/badge/Laravel%20Go-0.4-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Rust: [crenspire/laravel-rust-tenancy](https://github.com/crenspire/laravel-rust-tenancy).
 
